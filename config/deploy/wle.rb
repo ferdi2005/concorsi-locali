@@ -1,4 +1,5 @@
 set :application, "wle"
+set :branch, "wle"
 set :deploy_to,       "/home/#{fetch(:user)}/apps/#{fetch(:application)}"
 set :puma_bind,       "unix://#{shared_path}/tmp/sockets/#{fetch(:application)}-puma.sock"
 set :sidekiq_service_unit_name, "#{fetch(:application)}-sidekiq"
